@@ -1,0 +1,29 @@
+# Foundry artifacts
+out/
+cache/
+broadcast/
+docs/
+
+# Compiler output
+*.sol.bak
+
+# Dependencies (lib/ is committed via forge install but we vendor only forge-std as submodule;
+# this repo treats lib/forge-std as a tracked submodule).
+# (Other libs go to remappings.txt or git submodules.)
+
+# Env / secrets
+.env
+.env.local
+.env.*
+!.env.example
+deployments-*.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
